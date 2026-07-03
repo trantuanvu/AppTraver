@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "QRC.pdf",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

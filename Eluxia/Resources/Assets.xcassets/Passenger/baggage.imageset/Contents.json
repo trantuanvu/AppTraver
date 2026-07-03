@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "baggage.pdf",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

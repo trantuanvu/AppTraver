@@ -1,0 +1,742 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0C4CA8D82E50C1B500D937E9 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 0C4CA8D72E50C1B500D937E9 /* FirebaseAnalytics */; };
+		0C4CA8DA2E50C1B500D937E9 /* FirebaseAnalyticsIdentitySupport in Frameworks */ = {isa = PBXBuildFile; productRef = 0C4CA8D92E50C1B500D937E9 /* FirebaseAnalyticsIdentitySupport */; };
+		0C4CA8DC2E50C1B500D937E9 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 0C4CA8DB2E50C1B500D937E9 /* FirebaseAuth */; };
+		0C4CA8DF2E50C55100D937E9 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 0C4CA8DE2E50C55100D937E9 /* GoogleSignIn */; };
+		0C4CA8E12E50C55100D937E9 /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 0C4CA8E02E50C55100D937E9 /* GoogleSignInSwift */; };
+		0C4CA8ED2E51765600D937E9 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 0C4CA8EC2E51765600D937E9 /* FirebaseStorage */; };
+		0C649BC52EAA25A900EA27E6 /* SDWebImageSVGCoder in Frameworks */ = {isa = PBXBuildFile; productRef = 0C649BC42EAA25A900EA27E6 /* SDWebImageSVGCoder */; };
+		0C89B9472E4C84FE0002FB9D /* SDWebImageSwiftUI in Frameworks */ = {isa = PBXBuildFile; productRef = 0C89B9462E4C84FE0002FB9D /* SDWebImageSwiftUI */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0CC4B6C32E420C2C00372B0B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0CC4B6AC2E420C2B00372B0B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0CC4B6B32E420C2B00372B0B;
+			remoteInfo = Eluxia;
+		};
+		0CC4B6CD2E420C2C00372B0B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0CC4B6AC2E420C2B00372B0B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0CC4B6B32E420C2B00372B0B;
+			remoteInfo = Eluxia;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0CC4B6B42E420C2B00372B0B /* KFly.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KFly.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0CC4B6C22E420C2C00372B0B /* EluxiaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = EluxiaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0CC4B6CC2E420C2C00372B0B /* EluxiaUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = EluxiaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		0C4A158A2E5C0EA40084E669 /* Exceptions for "Eluxia" folder in "KFly" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+				Scenes/Home/View/DatePickerBottomSheetView.swift,
+				Scenes/Home/View/DayCell.swift,
+				Scenes/Home/View/SelectFlight/PassengerInformation/PassengerInformationSheetView/ContactInforSection/AreaCodePickerView.swift,
+				Scenes/Home/View/SelectFlight/PassengerInformation/PassengerInformationSheetView/ContactInforSection/ContactHistoryDropdown.swift,
+				Scenes/Home/View/SelectFlight/PassengerInformation/PassengerInformationSheetView/ContactInforSection/ContactInformationSection.swift,
+				Scenes/Home/View/SelectFlight/PassengerInformation/PassengerInformationSheetView/ContactInforSection/ContactInformationSectionWrapper.swift,
+				Scenes/Home/View/SelectFlight/PassengerInformation/PassengerInformationSheetView/ContactInforSection/ContactInformationSummaryCard.swift,
+				Scenes/Home/View/SelectFlight/PassengerInformation/PassengerInformationSheetView/ContactInforSection/ContactInformationView.swift,
+				Scenes/Home/View/SelectFlight/PassengerInformation/PassengerInformationSheetView/ContactInforSection/CustomTextField.swift,
+				Scenes/Home/View/SelectFlight/PassengerInformation/PassengerInformationSheetView/ContactInforSection/TitlePickerView.swift,
+				Scenes/Home/View/SelectFlight/PassengerInformation/Sections/PassengerInformationSection.swift,
+			);
+			target = 0CC4B6B32E420C2B00372B0B /* KFly */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		0CC4B6B62E420C2B00372B0B /* Eluxia */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				0C4A158A2E5C0EA40084E669 /* Exceptions for "Eluxia" folder in "KFly" target */,
+			);
+			path = Eluxia;
+			sourceTree = "<group>";
+		};
+		0CC4B6C52E420C2C00372B0B /* EluxiaTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = EluxiaTests;
+			sourceTree = "<group>";
+		};
+		0CC4B6CF2E420C2C00372B0B /* EluxiaUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = EluxiaUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0CC4B6B12E420C2B00372B0B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0C4CA8DF2E50C55100D937E9 /* GoogleSignIn in Frameworks */,
+				0C4CA8D82E50C1B500D937E9 /* FirebaseAnalytics in Frameworks */,
+				0C89B9472E4C84FE0002FB9D /* SDWebImageSwiftUI in Frameworks */,
+				0C4CA8E12E50C55100D937E9 /* GoogleSignInSwift in Frameworks */,
+				0C4CA8ED2E51765600D937E9 /* FirebaseStorage in Frameworks */,
+				0C4CA8DA2E50C1B500D937E9 /* FirebaseAnalyticsIdentitySupport in Frameworks */,
+				0C4CA8DC2E50C1B500D937E9 /* FirebaseAuth in Frameworks */,
+				0C649BC52EAA25A900EA27E6 /* SDWebImageSVGCoder in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0CC4B6BF2E420C2C00372B0B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0CC4B6C92E420C2C00372B0B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0CC4B6AB2E420C2B00372B0B = {
+			isa = PBXGroup;
+			children = (
+				0CC4B6B62E420C2B00372B0B /* Eluxia */,
+				0CC4B6C52E420C2C00372B0B /* EluxiaTests */,
+				0CC4B6CF2E420C2C00372B0B /* EluxiaUITests */,
+				0CC4B6B52E420C2B00372B0B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		0CC4B6B52E420C2B00372B0B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0CC4B6B42E420C2B00372B0B /* KFly.app */,
+				0CC4B6C22E420C2C00372B0B /* EluxiaTests.xctest */,
+				0CC4B6CC2E420C2C00372B0B /* EluxiaUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0CC4B6B32E420C2B00372B0B /* KFly */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0CC4B6D62E420C2C00372B0B /* Build configuration list for PBXNativeTarget "KFly" */;
+			buildPhases = (
+				0CC4B6B02E420C2B00372B0B /* Sources */,
+				0CC4B6B12E420C2B00372B0B /* Frameworks */,
+				0CC4B6B22E420C2B00372B0B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				0CC4B6B62E420C2B00372B0B /* Eluxia */,
+			);
+			name = KFly;
+			packageProductDependencies = (
+				0C89B9462E4C84FE0002FB9D /* SDWebImageSwiftUI */,
+				0C4CA8D72E50C1B500D937E9 /* FirebaseAnalytics */,
+				0C4CA8D92E50C1B500D937E9 /* FirebaseAnalyticsIdentitySupport */,
+				0C4CA8DB2E50C1B500D937E9 /* FirebaseAuth */,
+				0C4CA8DE2E50C55100D937E9 /* GoogleSignIn */,
+				0C4CA8E02E50C55100D937E9 /* GoogleSignInSwift */,
+				0C4CA8EC2E51765600D937E9 /* FirebaseStorage */,
+				0C649BC42EAA25A900EA27E6 /* SDWebImageSVGCoder */,
+			);
+			productName = Eluxia;
+			productReference = 0CC4B6B42E420C2B00372B0B /* KFly.app */;
+			productType = "com.apple.product-type.application";
+		};
+		0CC4B6C12E420C2C00372B0B /* EluxiaTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0CC4B6D92E420C2C00372B0B /* Build configuration list for PBXNativeTarget "EluxiaTests" */;
+			buildPhases = (
+				0CC4B6BE2E420C2C00372B0B /* Sources */,
+				0CC4B6BF2E420C2C00372B0B /* Frameworks */,
+				0CC4B6C02E420C2C00372B0B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0CC4B6C42E420C2C00372B0B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				0CC4B6C52E420C2C00372B0B /* EluxiaTests */,
+			);
+			name = EluxiaTests;
+			packageProductDependencies = (
+			);
+			productName = EluxiaTests;
+			productReference = 0CC4B6C22E420C2C00372B0B /* EluxiaTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		0CC4B6CB2E420C2C00372B0B /* EluxiaUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0CC4B6DC2E420C2C00372B0B /* Build configuration list for PBXNativeTarget "EluxiaUITests" */;
+			buildPhases = (
+				0CC4B6C82E420C2C00372B0B /* Sources */,
+				0CC4B6C92E420C2C00372B0B /* Frameworks */,
+				0CC4B6CA2E420C2C00372B0B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0CC4B6CE2E420C2C00372B0B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				0CC4B6CF2E420C2C00372B0B /* EluxiaUITests */,
+			);
+			name = EluxiaUITests;
+			packageProductDependencies = (
+			);
+			productName = EluxiaUITests;
+			productReference = 0CC4B6CC2E420C2C00372B0B /* EluxiaUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0CC4B6AC2E420C2B00372B0B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					0CC4B6B32E420C2B00372B0B = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					0CC4B6C12E420C2C00372B0B = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 0CC4B6B32E420C2B00372B0B;
+					};
+					0CC4B6CB2E420C2C00372B0B = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 0CC4B6B32E420C2B00372B0B;
+					};
+				};
+			};
+			buildConfigurationList = 0CC4B6AF2E420C2B00372B0B /* Build configuration list for PBXProject "Eluxia" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 0CC4B6AB2E420C2B00372B0B;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				0C89B9452E4C84FE0002FB9D /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */,
+				0C4CA8D62E50C1B500D937E9 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				0C4CA8DD2E50C55100D937E9 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+				0C649BC32EAA25A900EA27E6 /* XCRemoteSwiftPackageReference "SDWebImageSVGCoder" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 0CC4B6B52E420C2B00372B0B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0CC4B6B32E420C2B00372B0B /* KFly */,
+				0CC4B6C12E420C2C00372B0B /* EluxiaTests */,
+				0CC4B6CB2E420C2C00372B0B /* EluxiaUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0CC4B6B22E420C2B00372B0B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0CC4B6C02E420C2C00372B0B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0CC4B6CA2E420C2C00372B0B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0CC4B6B02E420C2B00372B0B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0CC4B6BE2E420C2C00372B0B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0CC4B6C82E420C2C00372B0B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0CC4B6C42E420C2C00372B0B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0CC4B6B32E420C2B00372B0B /* KFly */;
+			targetProxy = 0CC4B6C32E420C2C00372B0B /* PBXContainerItemProxy */;
+		};
+		0CC4B6CE2E420C2C00372B0B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0CC4B6B32E420C2B00372B0B /* KFly */;
+			targetProxy = 0CC4B6CD2E420C2C00372B0B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0CC4B6D42E420C2C00372B0B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = "$(SRCROOT)/Eluxia/Info.plist";
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "";
+			};
+			name = Debug;
+		};
+		0CC4B6D52E420C2C00372B0B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = "$(SRCROOT)/Eluxia/Info.plist";
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				TARGETED_DEVICE_FAMILY = "";
+			};
+			name = Release;
+		};
+		0CC4B6D72E420C2C00372B0B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Eluxia/EluxiaDebug.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = R684D2RP22;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Eluxia/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = KFly;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.travel";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.4;
+				MARKETING_VERSION = 1.8;
+				PRODUCT_BUNDLE_IDENTIFIER = com.airfeed.kfly;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				XROS_DEPLOYMENT_TARGET = 2.4;
+			};
+			name = Debug;
+		};
+		0CC4B6D82E420C2C00372B0B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Eluxia/Eluxia.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = R684D2RP22;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Eluxia/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = KFly;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.travel";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.4;
+				MARKETING_VERSION = 1.8;
+				PRODUCT_BUNDLE_IDENTIFIER = com.airfeed.kfly;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				XROS_DEPLOYMENT_TARGET = 2.4;
+			};
+			name = Release;
+		};
+		0CC4B6DA2E420C2C00372B0B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MACOSX_DEPLOYMENT_TARGET = 15.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = premetech.EluxiaTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Eluxia.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Eluxia";
+				XROS_DEPLOYMENT_TARGET = 2.4;
+			};
+			name = Debug;
+		};
+		0CC4B6DB2E420C2C00372B0B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MACOSX_DEPLOYMENT_TARGET = 15.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = premetech.EluxiaTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Eluxia.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Eluxia";
+				XROS_DEPLOYMENT_TARGET = 2.4;
+			};
+			name = Release;
+		};
+		0CC4B6DD2E420C2C00372B0B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MACOSX_DEPLOYMENT_TARGET = 15.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = premetech.EluxiaUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_TARGET_NAME = Eluxia;
+				XROS_DEPLOYMENT_TARGET = 2.4;
+			};
+			name = Debug;
+		};
+		0CC4B6DE2E420C2C00372B0B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MACOSX_DEPLOYMENT_TARGET = 15.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = premetech.EluxiaUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_TARGET_NAME = Eluxia;
+				XROS_DEPLOYMENT_TARGET = 2.4;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0CC4B6AF2E420C2B00372B0B /* Build configuration list for PBXProject "Eluxia" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0CC4B6D42E420C2C00372B0B /* Debug */,
+				0CC4B6D52E420C2C00372B0B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0CC4B6D62E420C2C00372B0B /* Build configuration list for PBXNativeTarget "KFly" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0CC4B6D72E420C2C00372B0B /* Debug */,
+				0CC4B6D82E420C2C00372B0B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0CC4B6D92E420C2C00372B0B /* Build configuration list for PBXNativeTarget "EluxiaTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0CC4B6DA2E420C2C00372B0B /* Debug */,
+				0CC4B6DB2E420C2C00372B0B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0CC4B6DC2E420C2C00372B0B /* Build configuration list for PBXNativeTarget "EluxiaUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0CC4B6DD2E420C2C00372B0B /* Debug */,
+				0CC4B6DE2E420C2C00372B0B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		0C4CA8D62E50C1B500D937E9 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.1.0;
+			};
+		};
+		0C4CA8DD2E50C55100D937E9 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.0.0;
+			};
+		};
+		0C649BC32EAA25A900EA27E6 /* XCRemoteSwiftPackageReference "SDWebImageSVGCoder" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SDWebImage/SDWebImageSVGCoder";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.8.0;
+			};
+		};
+		0C89B9452E4C84FE0002FB9D /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SDWebImage/SDWebImageSwiftUI";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.1.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0C4CA8D72E50C1B500D937E9 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0C4CA8D62E50C1B500D937E9 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		0C4CA8D92E50C1B500D937E9 /* FirebaseAnalyticsIdentitySupport */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0C4CA8D62E50C1B500D937E9 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsIdentitySupport;
+		};
+		0C4CA8DB2E50C1B500D937E9 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0C4CA8D62E50C1B500D937E9 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		0C4CA8DE2E50C55100D937E9 /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0C4CA8DD2E50C55100D937E9 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		0C4CA8E02E50C55100D937E9 /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0C4CA8DD2E50C55100D937E9 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+		0C4CA8EC2E51765600D937E9 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0C4CA8D62E50C1B500D937E9 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		0C649BC42EAA25A900EA27E6 /* SDWebImageSVGCoder */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0C649BC32EAA25A900EA27E6 /* XCRemoteSwiftPackageReference "SDWebImageSVGCoder" */;
+			productName = SDWebImageSVGCoder;
+		};
+		0C89B9462E4C84FE0002FB9D /* SDWebImageSwiftUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0C89B9452E4C84FE0002FB9D /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */;
+			productName = SDWebImageSwiftUI;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 0CC4B6AC2E420C2B00372B0B /* Project object */;
+}

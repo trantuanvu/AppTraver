@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "account_active.pdf",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
